@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function Person(name, age) {
+        // Properties
+        this.name = name;
+        this.age = age;
+
+        // Method to get name
+        this.getName = function () {
+          return `Name: ${this.name}`;
+        };
+
+        // Method to get age
+        this.getAge = function () {
+          return `Age: ${this.age}`;
+        };
+
+        // Method to greet
+        this.greet = function () {
+          return `Hello, my name is ${this.name} and I am ${this.age} years old.`;
+        };
+
+        // Method to check if person is adult
+        this.isAdult = function () {
+          return this.age >= 18 ? "Adult" : "Minor";
+        };
+      }
+      function add(){
+        
+      }
+      const user1 = new Person("Sabari", 21);
+      console.log(user1.getName()); // Name: Sabari
+      console.log(user1.getAge()); // Age: 21
+      console.log(user1.greet()); // Hello, my name is Sabari and I am 21 years old.
+      console.log(user1.isAdult()); // Adult
+
+      const user2 = new Person("Ravi", 16);
+      console.log(user2.greet()); // Hello, my name is Ravi and I am 16 years old.
+      console.log(user2.isAdult()); // Minor
+
+      console.log(this);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Helo</h1>
+
+    <script>
+      console.log(this);
+
+      function add(a, b) {
+        console.log(this);
+        function add2(c, d) {
+          console.log(this);
+        }
+        add2.call(obj)
+      }
+      // add()
+
+      const obj ={
+        name:'gislen',
+        add
+      }
+
+      obj.add()
+
+
+
+
+
+      // function say(msg) {
+      //   console.log("1st:", msg);
+      // }
+
+      // function say(msg, extra) {
+      //   console.log("2nd:", msg, extra);
+      // }
+      // var say = 100;
+      // console.log(say);
+
+      // function num() {
+      //   console.log(12345);
+      //   console.log(this);
+      // }
+
+      // window.num();
+      // num();
+    </script>
+  </body>
+</html>
